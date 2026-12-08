@@ -8,7 +8,7 @@
 <h3 align="center">Мост, который подключает ИИ-ассистентов к инженерным программам</h3>
 
 <p align="center">
-  <a href="https://github.com/yone9/usta-aka-dasturi/releases/latest"><b>Скачать</b></a> &nbsp;·&nbsp; <a href="#ustanovka"><b>Установка</b></a> &nbsp;·&nbsp; <a href="#mosty"><b>Мосты</b></a> &nbsp;·&nbsp; <a href="https://github.com/yone9/usta-aka-dasturi/releases/latest"><b>Что нового</b></a> &nbsp;·&nbsp; <a href="README.md">🇺🇿 O'zbekcha</a>
+  <a href="https://github.com/yone9/usta-aka-dasturi/releases/latest/download/UstaAka-Setup-0.7.0.exe"><b>Скачать</b></a> &nbsp;·&nbsp; <a href="#ustanovka"><b>Установка</b></a> &nbsp;·&nbsp; <a href="#mosty"><b>Мосты</b></a> &nbsp;·&nbsp; <a href="https://github.com/yone9/usta-aka-dasturi/releases/latest"><b>Что нового</b></a> &nbsp;·&nbsp; <a href="README.md">🇺🇿 O'zbekcha</a>
 </p>
 
 <p align="center">
@@ -41,9 +41,18 @@ Usta Aka — MCP-сервер для Windows. Он даёт Claude, ChatGPT, Gem
 <a id="ustanovka"></a>
 ## 📦 Установка
 
-**Через архив (рекомендуется)**
+**Одним файлом (рекомендуется)**
 
-Скачайте [**UstaAka-MCP-setup.zip**](https://github.com/yone9/usta-aka-dasturi/releases/latest), распакуйте в любую папку и запустите **`setup.cmd`**. Во время установки Usta Aka сама находит ИИ-ассистентов на компьютере и подключается к ним.
+<a href="https://github.com/yone9/usta-aka-dasturi/releases/latest/download/UstaAka-Setup-0.7.0.exe"><img src="https://img.shields.io/badge/⬇_UstaAka--Setup--0.7.0.exe-48_МБ-f5b819?style=for-the-badge&labelColor=1b2e4b" alt="Скачать"></a>
+
+Скачайте файл и запустите двойным щелчком. Примите лицензию — Usta Aka установится, сама найдёт ИИ-ассистентов на компьютере и подключится к ним. Права администратора не нужны.
+
+> [!NOTE]
+> Если Windows покажет окно **«Система Windows защитила ваш компьютер»** — нажмите **Подробнее → Выполнить в любом случае**. У файла пока нет цифровой подписи, поэтому Windows предупреждает.
+
+**Через архив**
+
+Скачайте [UstaAka-MCP-setup.zip](https://github.com/yone9/usta-aka-dasturi/releases/latest), распакуйте и запустите **`setup.cmd`**.
 
 **Требования**
 
