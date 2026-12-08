@@ -43,9 +43,9 @@ Har bir ko'prik — dastur bilan alohida aloqa. Dastur kompyuterda o'rnatilgan b
 
 **Bitta fayl bilan (tavsiya etiladi)**
 
-<a href="https://github.com/yone9/usta-aka-dasturi/releases/latest/download/UstaAka-Setup-0.7.0.exe"><img src="https://img.shields.io/badge/⬇_UstaAka--Setup--0.7.0.exe-48_MB-f5b819?style=for-the-badge&labelColor=1b2e4b" alt="Yuklab olish"></a>
+<a href="https://github.com/yone9/usta-aka-dasturi/releases/latest/download/UstaAka-Setup-0.7.0.exe"><img src="https://img.shields.io/badge/⬇_UstaAka--Setup--0.7.0.exe-20_MB-f5b819?style=for-the-badge&labelColor=1b2e4b" alt="Yuklab olish"></a>
 
-Faylni yuklab oling va ikki marta bosing. Litsenziyaga rozilik bildiring — Usta Aka o'rnatiladi, kompyuterdagi AI yordamchilarni o'zi topadi va ularga ulanadi. Administrator huquqlari kerak emas.
+Faylni yuklab oling va ikki marta bosing. O'rnatish ustasi o'zbek, rus yoki ingliz tilida ochiladi: litsenziyaga rozilik bildiring, «Keyingi» ni bosing — Usta Aka o'rnatiladi, kompyuterdagi AI yordamchilarni o'zi topadi va ularga ulanadi. Administrator huquqlari kerak emas.
 
 > [!NOTE]
 > Windows **«Windows protected your PC»** oynasini ko'rsatsa — **More info → Run anyway** ni bosing. Fayl hali raqamli imzoga ega emas, shuning uchun Windows ogohlantiradi.

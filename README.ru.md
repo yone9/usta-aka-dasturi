@@ -43,9 +43,9 @@ Usta Aka — MCP-сервер для Windows. Он даёт Claude, ChatGPT, Gem
 
 **Одним файлом (рекомендуется)**
 
-<a href="https://github.com/yone9/usta-aka-dasturi/releases/latest/download/UstaAka-Setup-0.7.0.exe"><img src="https://img.shields.io/badge/⬇_UstaAka--Setup--0.7.0.exe-48_МБ-f5b819?style=for-the-badge&labelColor=1b2e4b" alt="Скачать"></a>
+<a href="https://github.com/yone9/usta-aka-dasturi/releases/latest/download/UstaAka-Setup-0.7.0.exe"><img src="https://img.shields.io/badge/⬇_UstaAka--Setup--0.7.0.exe-20_МБ-f5b819?style=for-the-badge&labelColor=1b2e4b" alt="Скачать"></a>
 
-Скачайте файл и запустите двойным щелчком. Примите лицензию — Usta Aka установится, сама найдёт ИИ-ассистентов на компьютере и подключится к ним. Права администратора не нужны.
+Скачайте файл и запустите двойным щелчком. Откроется мастер установки на узбекском, русском или английском: примите лицензию, нажмите «Далее» — Usta Aka установится, сама найдёт ИИ-ассистентов на компьютере и подключится к ним. Права администратора не нужны.
 
 > [!NOTE]
 > Если Windows покажет окно **«Система Windows защитила ваш компьютер»** — нажмите **Подробнее → Выполнить в любом случае**. У файла пока нет цифровой подписи, поэтому Windows предупреждает.
